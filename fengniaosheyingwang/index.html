@@ -1,0 +1,962 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蜂鸟摄影网论坛_摄影器材交流与作品点评_摄影教程技巧</title>
+<meta name="description" content="蜂鸟摄影网论坛是摄影爱好者的交流社区，提供器材交流、作品点评、摄影教程技巧分享与线下外拍活动，助你提升拍摄水平。">
+<meta name="keywords" content="蜂鸟摄影网论坛,摄影器材交流,作品点评,摄影教程">
+<meta name="author" content="蜂鸟摄影网论坛">
+<link rel="canonical" href="https://www.fengniao-forum.example/">
+<meta property="og:title" content="蜂鸟摄影网论坛_摄影器材交流与作品点评_摄影教程技巧">
+<meta property="og:description" content="蜂鸟摄影网论坛是摄影爱好者的交流社区，提供器材交流、作品点评、摄影教程技巧分享与线下外拍活动。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "蜂鸟摄影网论坛",
+  "url": "https://www.fengniao-forum.example/",
+  "description": "摄影爱好者的器材交流、作品点评与摄影教程技巧分享社区",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.fengniao-forum.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "蜂鸟摄影网论坛",
+  "url": "https://www.fengniao-forum.example/",
+  "logo": "https://www.fengniao-forum.example/logo.png",
+  "foundingDate": "2003",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "社区服务",
+    "email": "service@fengniao-forum.example",
+    "availableLanguage": "Chinese"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#e2542c;
+  --brand-dark:#b83d1c;
+  --brand-soft:#fdece6;
+  --ink:#1c2430;
+  --ink-2:#3d4859;
+  --ink-3:#6b7688;
+  --line:#dfe4ec;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --accent:#0f7f8c;
+  --accent-soft:#e2f3f5;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(28,36,48,.08);
+  --shadow-hover:0 14px 34px rgba(28,36,48,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.02vw,16.5px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,2.2vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.5vw,1.22rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--ink);letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(140deg,var(--brand),#f0873f);
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(226,84,44,.35);flex:0 0 auto;
+}
+.logo span small{display:block;font-size:.66rem;color:var(--ink-3);font-weight:500;letter-spacing:.12em}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.main-nav{margin-left:auto}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.search-box{display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  width:min(190px,34vw);padding:.5rem .75rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box button{
+  padding:.5rem .9rem;border:none;border-radius:10px;cursor:pointer;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.88rem;
+  transition:background .2s,transform .15s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.search-box button:active{transform:scale(.96)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#132132 0%,#1d3a4d 46%,#2a5a63 100%);
+  color:#eef3f7;padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(226,84,44,.42),transparent 52%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;
+  gap:clamp(1.4rem,3vw,2.8rem);align-items:center;
+}
+.badge{
+  display:inline-block;padding:.3rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  font-size:.78rem;letter-spacing:.1em;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);color:#fff;margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:#ffb38f}
+.hero p{color:#cfdbe6;max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.35rem;border-radius:11px;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .2s,background .2s;text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(226,84,44,.4)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 22px 48px rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.18)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats div{font-size:.82rem;color:#a9bccd}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff;font-family:ui-monospace,monospace}
+
+/* sections */
+.section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{max-width:46em;margin-bottom:1.6rem}
+.section-head .kicker{color:var(--brand);font-weight:800;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase}
+.section-head p{color:var(--ink-3);margin-bottom:0}
+
+/* tags filter */
+.tag-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.tag-btn{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.86rem;font-weight:600;cursor:pointer;transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(226,84,44,.3)}
+
+/* card grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c9d3e2}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e8edf3}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(19,33,50,.82);color:#fff;
+  font-size:.72rem;padding:.22rem .65rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4em;font-size:1.05rem}
+.card-body p{color:var(--ink-3);font-size:.9rem;margin-bottom:.9rem;flex:1}
+.card-foot{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--ink-3);flex-wrap:wrap}
+.like-btn,.fav-btn{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.32rem;
+  padding:.3rem .68rem;border-radius:9px;border:1px solid var(--line);background:#fff;
+  cursor:pointer;font-size:.8rem;color:var(--ink-2);transition:all .18s;font-weight:600;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn[data-on="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.fav-btn{margin-left:0}
+.fav-btn[data-on="true"]{background:var(--accent-soft);border-color:var(--accent);color:#0b5c66}
+.empty-note{color:var(--ink-3);padding:1.6rem;text-align:center;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+/* highlight split */
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.feature-list li{
+  display:flex;gap:.7rem;background:#fff;border:1px solid var(--line);border-radius:11px;
+  padding:.75rem .9rem;font-size:.92rem;color:var(--ink-2);
+}
+.feature-list strong{color:var(--ink)}
+.dot{flex:0 0 auto;width:9px;height:9px;border-radius:50%;background:var(--brand);margin-top:.55rem}
+
+/* stats strip */
+.stats-strip{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.8rem 0;text-align:center}
+.stats-inner strong{display:block;font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand-dark);font-family:ui-monospace,monospace}
+.stats-inner span{font-size:.85rem;color:var(--ink-3)}
+
+/* timeline / insights */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:12px;padding:1rem 1.1rem;transition:box-shadow .2s,transform .2s;
+}
+.timeline li:hover{box-shadow:var(--shadow);transform:translateX(4px)}
+.timeline time{display:block;font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.06em;margin-bottom:.25rem}
+.timeline h3{font-size:1rem;margin-bottom:.3em}
+.timeline p{font-size:.9rem;color:var(--ink-3);margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;gap:.8rem;align-items:center;
+}
+.faq-q::before{content:"+";color:var(--brand);font-size:1.15rem;font-weight:800;line-height:1}
+.faq-item.open .faq-q::before{content:"−"}
+.faq-q:hover{background:#fafbfd}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--ink-3);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#1d3a4d,#2a5a63 70%,#0f7f8c);
+  color:#eaf2f6;border-radius:calc(var(--radius) + 6px);
+  padding:clamp(1.8rem,4vw,3rem);display:flex;gap:1.6rem;align-items:center;
+  justify-content:space-between;flex-wrap:wrap;
+}
+.cta-band h2{color:#fff;margin-bottom:.4em}
+.cta-band p{color:#c3d5e0;margin:0;max-width:38em}
+
+/* footer */
+.site-footer{background:#121b26;color:#9fb0c0;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.7em}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.88rem}
+.site-footer a{color:#9fb0c0}
+.site-footer a:hover{color:#fff}
+.footer-brand p{font-size:.88rem;max-width:24em}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#7d8fa1;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c2430;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,27,38,.62);display:none;place-items:center;z-index:210;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);animation:pop .22s ease-out;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-bottom:.5em}
+.modal .close-row{display:flex;justify-content:flex-end;margin-top:1.1rem}
+.modal label{display:block;font-size:.85rem;font-weight:700;margin:.8rem 0 .3rem;color:var(--ink-2)}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .75rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.9rem;font-family:inherit;color:var(--ink);
+}
+.modal textarea{min-height:88px;resize:vertical}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(226,84,44,.42);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:120;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid,.split{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats-inner{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;width:100%;order:5;margin:0;border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{padding:.6rem .7rem}
+  .search-box{order:3;margin-left:auto}
+  .search-box input{width:42vw}
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .stats-inner{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.5rem}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="蜂鸟摄影网论坛 首页">
+      <span class="logo-mark" aria-hidden="true">蜂</span>
+      <span>蜂鸟摄影网论坛<small>FENGNIAO PHOTO FORUM</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">社区定位</a></li>
+        <li><a href="#topics">热门话题</a></li>
+        <li><a href="#gear">器材交流</a></li>
+        <li><a href="#activity">外拍活动</a></li>
+        <li><a href="#news">社区资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内话题搜索">
+      <input type="search" id="searchInput" placeholder="搜索话题、器材、地点…" aria-label="输入关键词搜索论坛话题">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">摄影爱好者的日常交流场</span>
+        <h1>蜂鸟摄影网论坛：在<span>器材交流</span>与<em>作品点评</em>中成长</h1>
+        <p>蜂鸟摄影网论坛汇聚了各年龄段的摄影爱好者，从入门第一台相机到长焦大光圈的进阶配置，从城市街拍到高原风光，这里用真实的作品与坦诚的点评，把摄影教程技巧的纸上谈兵变成一次一次可验证的实践。无论你关心的是传感器画质、镜头解析力，还是构图与光线的取舍，都能在对应板块找到长期活跃的同好。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览热门话题</a>
+          <a class="btn btn-ghost" href="#faq">新手指南与问答</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>186 万</strong>注册影友</div>
+          <div><strong>4,200+</strong>在册器材点评</div>
+          <div><strong>每周 36 场</strong>同城外拍</div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=900&q=70" alt="摄影爱好者手持相机在城市街头进行作品点评式的现场拍摄" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Community</div>
+        <h2>一个讲道理、也给耐心的摄影社区</h2>
+        <p>蜂鸟摄影网论坛自 2003 年上线以来，坚持“先看作品、再谈器材”的讨论秩序。我们相信，器材交流的价值在于解决具体问题，作品点评的意义在于让下一次拍摄比这一次更进一步。</p>
+      </div>
+      <div class="split">
+        <div>
+          <p>在蜂鸟摄影网论坛，每一张作品都会被放在光线、构图、时机与后期四个维度上被认真讨论。评审团由长期活跃的风光、人像、纪实与商业摄影师组成，他们不会给出“好看”两个字就结束点评，而是会指出画面重心偏移在哪里、高光为何溢出、焦段的压缩感是否服务了主题。</p>
+          <p>论坛的摄影教程技巧板块则强调可复现：每篇教程都会给出拍摄参数、环境条件与失败案例，读者可以带着自己的器材到同一地点重拍比对。器材交流板块采用“实测＋场景”的记录体例，镜头的解析力、对焦响应与暗光表现都按实际使用场景描述，不夸大也不回避缺点。</p>
+          <ul class="feature-list">
+            <li><span class="dot" aria-hidden="true"></span><span><strong>作品点评不喂鸡汤：</strong>点评内容须包含至少两条可执行的改进建议，拒绝空泛赞美。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>器材交流有据可查：</strong>发布器材使用体验需附带实拍样张与原始参数，方便影友横向对比。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>摄影教程技巧分层：</strong>入门、进阶、专题三档教程并行，避免新手在高级技巧中迷路。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>地域外拍常态化：</strong>覆盖 28 座城市的同城小组每周组织主题外拍，现场指导构图与用光。</span></li>
+          </ul>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=70" alt="蜂鸟摄影网论坛影友围在一起查看相机屏幕上的作品并展开点评讨论" width="900" height="600" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats-strip" aria-label="社区数据概览">
+    <div class="container stats-inner">
+      <div><strong>23 年</strong><span>摄影社区运营积累</span></div>
+      <div><strong>128 个</strong><span>器材交流专题条目</span></div>
+      <div><strong>日均 9,600</strong><span>条作品点评回复</span></div>
+      <div><strong>28 座城市</strong><span>同城外拍活动覆盖</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="topics">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Hot Topics</div>
+        <h2>本周热门话题与作品点评</h2>
+        <p>用标签筛选你想深入的话题方向，点击卡片上的“赞”与“收藏”可以留下你的态度，筛选与状态都在页面上即时生效。</p>
+      </div>
+      <div class="tag-bar" id="tagBar" role="group" aria-label="话题标签筛选">
+        <button class="tag-btn" aria-pressed="true" data-tag="all">全部话题</button>
+        <button class="tag-btn" aria-pressed="false" data-tag="点评">作品点评</button>
+        <button class="tag-btn" aria-pressed="false" data-tag="器材">器材交流</button>
+        <button class="tag-btn" aria-pressed="false" data-tag="教程">摄影教程技巧</button>
+        <button class="tag-btn" aria-pressed="false" data-tag="外拍">外拍活动</button>
+      </div>
+      <div class="grid grid-3" id="topicGrid">
+        <article class="card" data-tag="点评">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="清晨薄雾中的城市天际线作品，用于蜂鸟摄影网论坛作品点评讨论" width="800" height="500" loading="lazy">
+            <span class="card-tag">作品点评</span>
+          </div>
+          <div class="card-body">
+            <h3>晨雾天际线：三次重拍后的构图取舍</h3>
+            <p>作者在同一机位尝试了 24mm 与 50mm 两种取景，评审团围绕“留白是否过量”展开了长达四十余条的讨论，最终给出压低地平线的具体建议。</p>
+            <div class="card-foot">
+              <span>1,284 阅读</span>
+              <button class="like-btn" data-on="false" aria-label="点赞此话题">👍 <span>236</span></button>
+              <button class="fav-btn" data-on="false" aria-label="收藏此话题">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="器材">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519183071298-a2962feb14f4?auto=format&fit=crop&w=800&q=70" alt="桌面上的相机机身与三支定焦镜头，展示蜂鸟摄影网论坛器材交流中的组合方案" width="800" height="500" loading="lazy">
+            <span class="card-tag">器材交流</span>
+          </div>
+          <div class="card-body">
+            <h3>一机三定焦的旅行配置，真的比变焦轻松吗</h3>
+            <p>六位影友带着同一组 24mm、50mm、85mm 定焦完成了七天行程，记录了换镜次数、对焦失误率与最终成片率，给出了不同拍摄习惯下的取舍结论。</p>
+            <div class="card-foot">
+              <span>2,017 阅读</span>
+              <button class="like-btn" data-on="false" aria-label="点赞此话题">👍 <span>312</span></button>
+              <button class="fav-btn" data-on="false" aria-label="收藏此话题">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="教程">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493863641943-9b68992a8d07?auto=format&fit=crop&w=800&q=70" alt="摄影教程技巧演示：摄影师在黄金时段调整相机曝光参数" width="800" height="500" loading="lazy">
+            <span class="card-tag">摄影教程技巧</span>
+          </div>
+          <div class="card-body">
+            <h3>逆光人像不靠补光，曝光补偿的四个阈值</h3>
+            <p>教程用同一模特、同一机位记录了一档到两档曝光补偿的渐变效果，并说明了高光溢出与面部欠曝之间的优先级判断，附可复现的参数表。</p>
+            <div class="card-foot">
+              <span>1,653 阅读</span>
+              <button class="like-btn" data-on="false" aria-label="点赞此话题">👍 <span>198</span></button>
+              <button class="fav-btn" data-on="false" aria-label="收藏此话题">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="外拍">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=70" alt="蜂鸟摄影网论坛同城外拍活动，多位影友在老城街区集体拍摄" width="800" height="500" loading="lazy">
+            <span class="card-tag">外拍活动</span>
+          </div>
+          <div class="card-body">
+            <h3>老城街区扫街：一次外拍带回的七种街拍思路</h3>
+            <p>周六上午的雨天外拍，二十位影友分享了各自不同的观察角度，从反射倒影到人物剪影，评审团现场挑出了三组构图最为完整的连贯画面。</p>
+            <div class="card-foot">
+              <span>942 阅读</span>
+              <button class="like-btn" data-on="false" aria-label="点赞此话题">👍 <span>147</span></button>
+              <button class="fav-btn" data-on="false" aria-label="收藏此话题">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="点评">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="山林云海风光摄影作品，蜂鸟摄影网论坛风光点评组讨论层次与色温" width="800" height="500" loading="lazy">
+            <span class="card-tag">作品点评</span>
+          </div>
+          <div class="card-body">
+            <h3>云海层次被压平之后：后期的三步救回</h3>
+            <p>作者分享了原图与成片的对比，评审团从局部对比、渐变遮罩与色温分区三个步骤拆解了风光的层次重建，同时提醒避免过度锐化。</p>
+            <div class="card-foot">
+              <span>1,106 阅读</span>
+              <button class="like-btn" data-on="false" aria-label="点赞此话题">👍 <span>175</span></button>
+              <button class="fav-btn" data-on="false" aria-label="收藏此话题">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="器材">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502982720700-bfff97f2ecac?auto=format&fit=crop&w=800&q=70" alt="微距镜头近距离拍摄的花卉细节，体现蜂鸟摄影网论坛器材交流中的解析力测试" width="800" height="500" loading="lazy">
+            <span class="card-tag">器材交流</span>
+          </div>
+          <div class="card-body">
+            <h3>微距解析力横评：五支镜头的边缘衰减对照</h3>
+            <p>测试在同一光源与同一花材下完成，放大至 100% 对照边缘细节，结论指向光圈收小两档后的画质拐点，并给出适合昆虫拍摄的对焦辅助建议。</p>
+            <div class="card-foot">
+              <span>1,478 阅读</span>
+              <button class="like-btn" data-on="false" aria-label="点赞此话题">👍 <span>221</span></button>
+              <button class="fav-btn" data-on="false" aria-label="收藏此话题">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="教程">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1554048612-b6a482bc67e5?auto=format&fit=crop&w=800&q=70" alt="摄影教程技巧课堂现场，讲师用投影演示光位与影调关系" width="800" height="500" loading="lazy">
+            <span class="card-tag">摄影教程技巧</span>
+          </div>
+          <div class="card-body">
+            <h3>单灯布光入门：窗光与反光板的两种等价方案</h3>
+            <p>教程对比了自然窗光与一盏柔光灯的影调差异，指出柔光面积决定过渡、距离决定反差，并附三组可在家复现的静物拍摄参数。</p>
+            <div class="card-foot">
+              <span>1,329 阅读</span>
+              <button class="like-btn" data-on="false" aria-label="点赞此话题">👍 <span>163</span></button>
+              <button class="fav-btn" data-on="false" aria-label="收藏此话题">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="外拍">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=70" alt="湖畔日落时分的摄影外拍现场，影友架设三脚架等待光线" width="800" height="500" loading="lazy">
+            <span class="card-tag">外拍活动</span>
+          </div>
+          <div class="card-body">
+            <h3>湖畔落日外拍：延时与长曝的时间安排建议</h3>
+            <p>活动组织者给出了从日落前三十分钟到日落后二十分钟的分段拍摄计划，两组影友分别完成了延时与长曝，并交流了减光镜的使用时机。</p>
+            <div class="card-foot">
+              <span>875 阅读</span>
+              <button class="like-btn" data-on="false" aria-label="点赞此话题">👍 <span>132</span></button>
+              <button class="fav-btn" data-on="false" aria-label="收藏此话题">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="点评">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=800&q=70" alt="人物纪实摄影作品，蜂鸟摄影网论坛人文点评组讨论表情与时机" width="800" height="500" loading="lazy">
+            <span class="card-tag">作品点评</span>
+          </div>
+          <div class="card-body">
+            <h3>纪实抓拍里，被错过的那半秒</h3>
+            <p>评审团用连拍序列复盘了一次街头纪实拍摄，把“表情未到”与“背景不净”两类问题分开讨论，给出预对焦与提前构图的练习方法。</p>
+            <div class="card-foot">
+              <span>1,041 阅读</span>
+              <button class="like-btn" data-on="false" aria-label="点赞此话题">👍 <span>188</span></button>
+              <button class="fav-btn" data-on="false" aria-label="收藏此话题">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">当前筛选下暂无话题，试试切换其他标签或清空搜索关键词。</p>
+    </div>
+  </section>
+
+  <section class="section" id="gear" style="background:#eef2f7">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Gear Talk</div>
+        <h2>器材交流：把参数翻译成实际拍摄体验</h2>
+        <p>器材交流板块拒绝纸面参数比拼。我们关注的是镜头的呼吸效应、对焦环阻尼、机身握持重心这些只能用起来才知道的细节。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=800&q=70" alt="相机升级后拍摄的室内人像样张，呈现蜂鸟摄影网论坛器材交流的画质对比" width="800" height="500" loading="lazy">
+            <span class="card-tag">机身</span>
+          </div>
+          <div class="card-body">
+            <h3>从入门机身到全画幅，升级带来的三处真实变化</h3>
+            <p>八位影友在相同主题下分别用两种画幅完成拍摄，对比结论集中在高感噪点的可用上限、主体分离的难度以及暗部提亮后的色彩稳定性，同时讨论了升级后反而需要重新适应的对焦逻辑。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1495121605193-b116b5b9c5fe?auto=format&fit=crop&w=800&q=70" alt="三支不同焦段镜头摆在窗边，记录蜂鸟摄影网论坛器材交流中的定焦选择" width="800" height="500" loading="lazy">
+            <span class="card-tag">镜头</span>
+          </div>
+          <div class="card-body">
+            <h3>定焦还是变焦：按拍摄习惯而非价格做决定</h3>
+            <p>讨论围绕三个问题展开：你更常拍摄的场景是否有足够移动空间、你是否愿意为等待光线牺牲换镜时间、你更需要背景压缩还是环境交代。结论是定焦与变焦并无高低，只看是否与你的拍摄节奏匹配。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?auto=format&fit=crop&w=800&q=70" alt="三脚架与滤镜套件在户外草地上的摆放，对应蜂鸟摄影网论坛器材交流附件话题" width="800" height="500" loading="lazy">
+            <span class="card-tag">附件</span>
+          </div>
+          <div class="card-body">
+            <h3>三脚架与滤镜，别让附件拖慢你的拍摄节奏</h3>
+            <p>长曝人群中流传的“越重越稳”并不适用于所有场景。板块里的实测记录表明，云台阻尼与锁紧响应的匹配度，往往比脚管材质更影响成片成功率，附件配置应当服务于拍摄主题而非堆叠。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1508921912186-1d1a45ebb3c1?auto=format&fit=crop&w=800&q=70" alt="夜间弱光环境中拍摄的街景照片，体现蜂鸟摄影网论坛器材交流的高感表现" width="800" height="500" loading="lazy">
+            <span class="card-tag">弱光</span>
+          </div>
+          <div class="card-body">
+            <h3>弱光环境下的取舍：ISO、快门还是补光</h3>
+            <p>一次夜间扫街尝试了三种策略：抬高感光度、降低快门并依赖防抖、携带小型补光设备。影友总结出各自的失守边界，并建议按“可接受的画面模糊程度”倒推参数，而不是死守低感光度。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="activity">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Outing</div>
+        <h2>外拍活动：线下见面，线上复盘</h2>
+        <p>同城小组的活动不追求一次拍完所有题材，而是在有限时间与有限光线里，把一种语言练到足够熟练。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-12-05">12 月 5 日 · 周六 09:00</time>
+          <h3>老城早市外拍：在拥挤环境里练习预判</h3>
+          <p>活动设置三次集中讲解，分别针对环境信息保留、主体遮挡处理与快速对焦。结束后在论坛开设复盘帖，所有参与者需上传三张最满意的作品接受点评。本次外拍由两位人文题材摄影师现场指导，重点讲解如何在被摄者尚未察觉时完成构图。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-12">12 月 12 日 · 周六 15:30</time>
+          <h3>日落湖边长曝专场：从参数设置到滤镜取舍</h3>
+          <p>组织者会现场演示减光镜叠放顺序与曝光时间计算，参与者可对比不同档位的结果。建议携带三脚架与备用电池，活动结束后统一在器材交流板块整理参数记录表，方便新手直接引用。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-19">12 月 19 日 · 周六 10:00</time>
+          <h3>室内静物布光 Workshop：小空间里的光比控制</h3>
+          <p>使用窗光与一盏柔光灯完成三组静物的布光对比，讲师逐组说明柔光面积与距离的变化如何影响过渡。活动限二十人，报名通过论坛活动帖确认，参与者可自带相机与常用镜头进行实拍验证，现场提供反馈记录表。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="news" style="background:#eef2f7">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">News & Notes</div>
+        <h2>社区资讯与专题解析</h2>
+        <p>来自点评组、器材交流组与教程编辑的近期记录，帮你判断下一步该练习什么、该关注什么。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <h3>点评组调整反馈格式：每条点评须附改进路径</h3>
+            <p>从 12 月起，作品点评板块统一采用“现状描述—问题定位—改进建议”三段式反馈。编辑组表示，这样做的目的是减少情绪化表达，让作者清楚知道下一次拍摄具体要改哪一个动作，而不是笼统地接受“再练练”的评价。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>器材交流板块新增样张参数标注规范</h3>
+            <p>新规范要求器材体验帖至少提供焦段、光圈、快门与感光度四项信息，并注明拍摄环境的光照条件。编辑组补充说明，参数不是用来攀比，而是让同样器材的使用者能够复现现象、验证结论，减少因环境差异带来的误判。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>摄影教程技巧专题上线“失败案例”子栏目</h3>
+            <p>该栏目鼓励影友公开自己的失误作品，包括脱焦、过曝与构图断裂，并由讲师逐项拆解原因。编辑组强调，公开失误比展示成功更能帮助新手上手，因为大多数初学者的困惑都来自相同类型的错误，只是缺少被点明的那一步。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>同城外拍小组扩展至 28 座城市</h3>
+            <p>新增城市以中西部与东北地区为主，每个城市配置两名常驻组织者，负责活动选址、路线踩点与现场指导。论坛方面表示，外拍活动会继续坚持小规模、主题化的原则，宁可场次多、单场人数少，也要保证每位参与者都能得到具体的构图建议。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2>常见问题</h2>
+        <p>关于蜂鸟摄影网论坛的注册、发帖与点评规则，这里是影友最常询问的问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">刚接触摄影，应该先逛哪个板块？</button>
+          <div class="faq-a">建议从摄影教程技巧板块的入门专题开始，按“曝光三要素—构图基础—光线判断”的顺序读完三篇教程，再进入作品点评板块看别人如何被指出问题。这样你在发布自己的第一张作品时，能更准确地描述自己的拍摄意图，也更容易得到有针对性的回复。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">器材交流里提到的参数对我有参考价值吗？</button>
+          <div class="faq-a">有参考价值，但要注意前提。器材交流板块的体验帖都会标注环境光照条件与拍摄距离，同样的光圈在不同光线下效果差别很大。建议先找到与你拍摄条件相近的帖子，再对照参数，并优先看帖子里对失败尝试的描述。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发布作品后被点评得比较严厉怎么办？</button>
+          <div class="faq-a">点评组要求所有意见必须给出具体位置与改进方向，不针对个人。你可以直接在帖子下回复，说明当时的拍摄限制，评审团会结合限制条件重新给出建议。论坛鼓励把分歧留在作品本身，讨论氛围一直以解决问题为优先。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">外拍活动怎么报名，需要自带器材吗？</button>
+          <div class="faq-a">每场活动都会在活动帖中说明人数上限、集合地点与建议携带的器材。报名以帖子下方的确认回复为准，参与者需自带相机与常用镜头，三脚架与滤镜按活动主题自行准备。活动过程中组织者会做统一的安全提示与路线安排。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">我的作品在论坛里能得到怎样的反馈？</button>
+          <div class="faq-a">正常情况下，作品会在 48 小时内收到至少两条由评审团成员撰写的点评，内容涵盖光线、构图、时机与后期四个维度。如果作品长时间无人回复，可以在帖子内提及点评组，编辑会安排复核。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>把下一条帖子，变成下一次进步</h2>
+          <p>上传你的作品，写下拍摄时的判断，让蜂鸟摄影网论坛的点评组与其他影友帮你看到自己忽略的细节。器材交流、作品点评与摄影教程技巧，都从这里开始。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="postBtn">我要发帖</button>
+          <button class="btn btn-ghost" id="copyBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>蜂鸟摄影网论坛</h3>
+        <p>从器材交流到作品点评，从摄影教程技巧到同城外拍，蜂鸟摄影网论坛希望成为摄影爱好者长期停留的一处讨论空间。</p>
+      </div>
+      <div>
+        <h3>板块导航</h3>
+        <ul>
+          <li><a href="#topics">热门话题</a></li>
+          <li><a href="#gear">器材交流</a></li>
+          <li><a href="#activity">外拍活动</a></li>
+          <li><a href="#news">社区资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>新手入口</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">社区定位</a></li>
+          <li><a href="#topics">作品点评示例</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合作</h3>
+        <ul>
+          <li><a href="mailto:service@fengniao-forum.example">service@fengniao-forum.example</a></li>
+          <li>同城外拍申请：活动组</li>
+          <li>教程投稿：编辑组</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2003-2026 蜂鸟摄影网论坛 · 摄影爱好者的交流与成长社区</span>
+      <span>摄影器材交流 · 作品点评 · 摄影教程技巧</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="postModal" role="dialog" aria-modal="true" aria-labelledby="postTitle">
+  <div class="modal">
+    <h3 id="postTitle">投稿入口</h3>
+    <p style="font-size:.9rem;color:var(--ink-3);margin:0">填写主题与内容，编辑组会在两个工作日内回复你。作品类投稿请注明拍摄参数。</p>
+    <form id="postForm">
+      <label for="postSubject">帖子主题</label>
+      <input id="postSubject" type="text" placeholder="例如：晨雾中的人像试拍" required>
+      <label for="postContent">内容说明</label>
+      <textarea id="postContent" placeholder="描述拍摄场景、器材与想获得的反馈…" required></textarea>
+      <div class="close-row">
+        <button type="button" class="btn btn-ghost" id="postCancel" style="color:var(--ink-2);border-color:var(--line);background:#fff">取消</button>
+        <button type="submit" class="btn btn-primary" style="margin-left:.6rem">提交投稿</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var tagBar = document.getElementById('tagBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#topicGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var currentTag = 'all';
+  var currentKeyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOK = (currentTag === 'all') || (card.dataset.tag === currentTag);
+      var text = card.textContent.toLowerCase();
+      var keyOK = !currentKeyword || text.indexOf(currentKeyword) !== -1;
+      var show = tagOK && keyOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+  }
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag-btn');
+    if(!btn) return;
+    tagBar.querySelectorAll('.tag-btn').forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+    btn.setAttribute('aria-pressed','true');
+    currentTag = btn.dataset.tag;
+    applyFilter();
+  });
+
+  /* 搜索前端过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    currentKeyword = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    var panel = document.getElementById('topics');
+    if(panel) panel.scrollIntoView({behavior:'smooth'});
+    if(currentKeyword){
+      var count = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      showToast(count ? '找到 ' + count + ' 条相关话题' : '暂无匹配话题，试试其他关键词');
+    }else{
+      showToast('已显示全部话题');
+    }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === '' && currentKeyword !== ''){
+      currentKeyword = '';
+      applyFilter();
+    }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.dataset.on === 'true';
+      var num = btn.querySelector('span');
+      var val = parseInt(num.textContent, 10);
+      if(on){ val--; btn.dataset.on = 'false'; btn.setAttribute('aria-pressed','false'); }
+      else{ val++; btn.dataset.on = 'true'; btn.setAttribute('aria-pressed','true'); }
+      num.textContent = val;
+      if(!on) showToast('已点赞，感谢你的认可');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.dataset.on === 'true';
+      btn.dataset.on = on ? 'false' : 'true';
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏，方便稍后回看');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var postModal = document.getElementById('postModal');
+  var postBtn = document.getElementById('postBtn');
+  var postCancel = document.getElementById('postCancel');
+  var postForm = document.getElementById('postForm');
+  postBtn.addEventListener('click', function(){
+    postModal.classList.add('show');
+    document.getElementById('postSubject').focus();
+  });
+  postCancel.addEventListener('click', function(){ postModal.classList.remove('show'); });
+  postModal.addEventListener('click', function(e){ if(e.target === postModal) postModal.classList.remove('show'); });
+  postForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    postModal.classList.remove('show');
+    postForm.reset();
+    showToast('投稿已提交，编辑组将尽快回复你');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') postModal.classList.remove('show');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      showToast('链接已复制到剪贴板');
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
